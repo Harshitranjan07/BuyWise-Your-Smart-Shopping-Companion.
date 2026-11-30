@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="frontend/public/favicon.svg" alt="BuyWise Logo" width="72" height="72" />
+  <img src="frontend/public/favicon.svg" alt="BuyWise Logo" width="84" height="84" />
 </p>
 
 <h1 align="center">BuyWise</h1>
@@ -7,6 +7,12 @@
 <p align="center">
   <strong>Shop Smart. Compare More. Save Better.</strong><br>
   <em>AI-powered shopping intelligence & real-time price comparison engine for Indian e-commerce.</em>
+</p>
+
+<p align="center">
+  <a href="https://harshitranjan07.github.io/BuyWise-Your-Smart-Shopping-Companion./">
+    <img src="https://img.shields.io/badge/🌐_Live_Website-Visit_BuyWise-2563EB?style=for-the-badge" alt="Live Website" />
+  </a>
 </p>
 
 <p align="center">
@@ -21,9 +27,19 @@
 
 ---
 
+## 🌐 Live Demo
+
+**Try BuyWise Live:** [**https://harshitranjan07.github.io/BuyWise-Your-Smart-Shopping-Companion./**](https://harshitranjan07.github.io/BuyWise-Your-Smart-Shopping-Companion./)
+
+> Deployed via GitHub Pages with an interactive client-side catalog & live open-catalog search fallback so you can search any product, compare prices, inspect Recharts price history, test OLED dark mode, and jump directly to retailer stores right in your browser.
+
+---
+
 ## 📌 Table of Contents
 
+- [Live Demo](#-live-demo)
 - [Overview](#-overview)
+- [Advantages — Why BuyWise?](#-advantages--why-buywise)
 - [Design Identity & UI/UX](#-design-identity--uiux)
 - [Key Features](#-key-features)
 - [Supported Retailers](#-supported-retailers)
@@ -54,6 +70,19 @@ Whether you search by name across **any product category** (from smartphones, la
 4. **Visualizes historical price trends** with 30-day, 90-day, and all-time interactive charts.
 5. **Enables automated price drop tracking** with background cron monitoring and email alerts.
 6. **Supplies direct, working store links** so shoppers can purchase immediately on the retailer's official website.
+
+---
+
+## 🏆 Advantages — Why BuyWise?
+
+| Advantage | How BuyWise Solves It |
+| :--- | :--- |
+| **Zero Mismatched Comparisons** | Strict **variant-locking** ensures 128GB is never compared against 256GB, and King-size bedding is never compared against Queen-size. |
+| **Universal Category Coverage** | Unlike electronics-only trackers, BuyWise supports **17+ categories** — fashion, footwear, bedding, kitchen appliances, beauty, fitness, and more. |
+| **Transparent Data Integrity** | Clearly distinguishes `LIVE` retailer API data from `DEMO` mode and never fabricates broken affiliate links. |
+| **Time & Money Saved** | Eliminates opening 6+ browser tabs across Amazon, Flipkart, Myntra, Croma, Reliance Digital, and Tata CLiQ — surfacing the lowest price and exact savings in seconds. |
+| **Smarter Buying Timing** | Historical price charts + AI BuyWise Pick reasoning help you decide whether to **buy now** or **set a target price alert**. |
+| **True OLED Dark Mode & Clean UX** | Minimalist Swiss-inspired interface with pure `#000000` OLED dark mode and subtle 3D Framer Motion transitions — fast, readable, and clutter-free. |
 
 ---
 

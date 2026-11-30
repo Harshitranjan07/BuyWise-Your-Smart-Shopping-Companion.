@@ -23,7 +23,7 @@ export function App() {
     <ThemeProvider>
       <ToastProvider>
         <AuthProvider>
-          <BrowserRouter>
+          <BrowserRouter basename={import.meta.env.BASE_URL}>
             <AppShell>
               <Routes>
                 <Route path="/" element={<HomePage />} />
