@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Theme: Black · Blue (#2563EB) · Slate (#64748B / #E2E8F0) · White (#FFFFFF) · Violet (#7C3AED) · Mint (#10B981) */
+:root {
+  color-scheme: light dark;
+  --bw-bg: #FFFFFF;
+  --bw-card: #FFFFFF;
+  --bw-elevated: #F8FAFC;
+  --bw-border: #E2E8F0;
+  --bw-text: #09090B;
+  --bw-muted: #64748B;
+  --bw-primary: #2563EB;
+  --bw-violet: #7C3AED;
+  --bw-mint: #10B981;
+  --bw-scrollbar-track: #F8FAFC;
+  --bw-scrollbar-thumb: #CBD5E1;
+  accent-color: #2563EB;
+  scrollbar-color: var(--bw-scrollbar-thumb) var(--bw-scrollbar-track);
+}
+
+/* True OLED Black Dark Mode */
+:root:has(> head > meta[name="color-scheme"][content="dark"]),
+:root.dark {
+  color-scheme: dark;
+  --bw-bg: #000000;
+  --bw-card: #090A0D;
+  --bw-elevated: #111318;
+  --bw-border: #1E293B;
+  --bw-text: #FFFFFF;
+  --bw-muted: #94A3B8;
+  --bw-scrollbar-track: #000000;
+  --bw-scrollbar-thumb: #334155;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])):not(.light) {
+    --bw-bg: #000000;
+    --bw-card: #090A0D;
+    --bw-elevated: #111318;
+    --bw-border: #1E293B;
+    --bw-text: #FFFFFF;
+    --bw-muted: #94A3B8;
+    --bw-scrollbar-track: #000000;
+    --bw-scrollbar-thumb: #334155;
+  }
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--bw-bg);
+  color: var(--bw-text);
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* Native <dialog> modal scroll containment */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.7);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Responsive comparison table */
+.bw-table-wrapper {
+  overflow-x: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+}
+
+.bw-comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.bw-comparison-table thead th {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  background-color: var(--bw-elevated);
+}
+
+:focus-visible {
+  outline: 2px solid #2563EB;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

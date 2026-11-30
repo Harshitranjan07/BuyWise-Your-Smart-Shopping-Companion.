@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+frontend/.env
+backend/.env
+.buywise-local-db.json
+*.log
+*.tsbuildinfo
+.DS_Store
+coverage/
