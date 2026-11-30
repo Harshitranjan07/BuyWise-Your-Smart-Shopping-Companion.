@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/BuyWise-Your-Smart-Shopping-Companion./favicon.svg" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('color-scheme');
+          var meta = document.querySelector('meta[name="color-scheme"]');
+          if (meta && (stored === 'light' || stored === 'dark')) {
+            meta.content = stored;
+          }
+          var isDark =
+            stored === 'dark' ||
+            (!stored && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <title>BuyWise — Compare Any Product &amp; Shop Directly</title>
+    <meta
+      name="description"
+      content="Compare prices across Amazon India, Flipkart, Myntra, Croma, Reliance Digital, and Tata CLiQ."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/BuyWise-Your-Smart-Shopping-Companion./assets/index-BEmRUFTe.js"></script>
+    <link rel="modulepreload" crossorigin href="/BuyWise-Your-Smart-Shopping-Companion./assets/react-vendor-CLaYp5W7.js">
+    <link rel="modulepreload" crossorigin href="/BuyWise-Your-Smart-Shopping-Companion./assets/motion-BqlULZS3.js">
+    <link rel="modulepreload" crossorigin href="/BuyWise-Your-Smart-Shopping-Companion./assets/charts-D5EELhD3.js">
+    <link rel="stylesheet" crossorigin href="/BuyWise-Your-Smart-Shopping-Companion./assets/index-CwtZ8iIW.css">
+  </head>
+  <body class="bg-surface-bg text-ink-primary antialiased selection:bg-brand-primary/20 selection:text-brand-primary">
+    <div id="root"></div>
+  </body>
+</html>
